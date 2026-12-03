@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jadwal Ramadhan 2027</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:640px;margin:24px auto;padding:0 12px}
+.head{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+h1{font-size:1.3rem;margin:0}
+button{padding:6px 14px;cursor:pointer}
+table{border-collapse:collapse;width:100%}
+th,td{border:1px solid #bbb;padding:4px 8px;text-align:left}
+th{background:#f0f0f0}
+td:first-child{white-space:nowrap}
+input{width:100%;box-sizing:border-box;border:0;padding:4px;font:inherit;background:transparent}
+input:focus{outline:2px solid #4a90d9;background:#fff}
+@media print{button{display:none}}
+</style>
+</head>
+<body data-rev="2" data-name="jadwal-ramadhan-2027">
+<div class="head"><h1>Jadwal Ramadhan 2027</h1><button id="unduh" type="button">Unduh</button></div>
+<table>
+<thead><tr><th>No. Tgl Hari</th><th>Subuh</th><th>Tarawih</th></tr></thead>
+<tbody>
+<tr><td>1. 8 Feb Senin</td><td><input type="text" value=""></td><td><input type="text" value=""></td></tr>
+<tr><td>2. 9 Feb Selasa</td><td><input type="text" value="MifFalah"></td><td><input type="text" value=""></td></tr>
+<tr><td>3. 10 Feb Rabu</td><td><input type="text" value="Islah"></td><td><input type="text" value=""></td></tr>
+<tr><td>4. 11 Feb Kamis</td><td><input type="text" value="Arrohmah"></td><td><input type="text" value="Arrohmah"></td></tr>
+<tr><td>5. 12 Feb Jumat</td><td><input type="text" value="Kragilan"></td><td><input type="text" value=""></td></tr>
+<tr><td>6. 13 Feb Sabtu</td><td><input type="text" value="Ktngplk"></td><td><input type="text" value="Kragilan"></td></tr>
+<tr><td>7. 14 Feb Minggu</td><td><input type="text" value="Sia"></td><td><input type="text" value="Sia"></td></tr>
+<tr><td>8. 15 Feb Senin</td><td><input type="text" value=""></td><td><input type="text" value=""></td></tr>
+<tr><td>9. 16 Feb Selasa</td><td><input type="text" value=""></td><td><input type="text" value=""></td></tr>
+<tr><td>10. 17 Feb Rabu</td><td><input type="text" value=""></td><td><input type="text" value=""></td></tr>
+<tr><td>11. 18 Feb Kamis</td><td><input type="text" value="Arrohmah "></td><td><input type="text" value="Arrohmah "></td></tr>
+<tr><td>12. 19 Feb Jumat</td><td><input type="text" value=""></td><td><input type="text" value=""></td></tr>
+<tr><td>13. 20 Feb Sabtu</td><td><input type="text" value=""></td><td><input type="text" value=""></td></tr>
+<tr><td>14. 21 Feb Minggu</td><td><input type="text" value="Sia"></td><td><input type="text" value="Sia"></td></tr>
+<tr><td>15. 22 Feb Senin</td><td><input type="text" value=""></td><td><input type="text" value=""></td></tr>
+<tr><td>16. 23 Feb Selasa</td><td><input type="text" value=""></td><td><input type="text" value=""></td></tr>
+<tr><td>17. 24 Feb Rabu</td><td><input type="text" value="Kragilan"></td><td><input type="text" value=""></td></tr>
+<tr><td>18. 25 Feb Kamis</td><td><input type="text" value="Arrohmah "></td><td><input type="text" value="Arrohmah "></td></tr>
+<tr><td>19. 26 Feb Jumat</td><td><input type="text" value=""></td><td><input type="text" value=""></td></tr>
+<tr><td>20. 27 Feb Sabtu</td><td><input type="text" value="Ktngmplk"></td><td><input type="text" value=""></td></tr>
+<tr><td>21. 28 Feb Minggu</td><td><input type="text" value=""></td><td><input type="text" value=""></td></tr>
+<tr><td>22. 1 Mar Senin</td><td><input type="text" value=""></td><td><input type="text" value="Islah "></td></tr>
+<tr><td>23. 2 Mar Selasa</td><td><input type="text" value=""></td><td><input type="text" value=""></td></tr>
+<tr><td>24. 3 Mar Rabu</td><td><input type="text" value=""></td><td><input type="text" value="Mftflh"></td></tr>
+<tr><td>25. 4 Mar Kamis</td><td><input type="text" value="Mfthflh"></td><td><input type="text" value=""></td></tr>
+<tr><td>26. 5 Mar Jumat</td><td><input type="text" value=""></td><td><input type="text" value="Ktngplk"></td></tr>
+<tr><td>27. 6 Mar Sabtu</td><td><input type="text" value="Islah "></td><td><input type="text" value=""></td></tr>
+<tr><td>28. 7 Mar Minggu</td><td><input type="text" value=""></td><td><input type="text" value=""></td></tr>
+<tr><td>29. 8 Mar Senin</td><td><input type="text" value=""></td><td><input type="text" value=""></td></tr>
+<tr><td>30. 9 Mar Selasa</td><td><input type="text" value=""></td><td><input type="text" value=""></td></tr>
+</tbody>
+</table>
+<script>
+document.getElementById('unduh').addEventListener('click', function () {
+  var b = document.body;
+  var rev = (parseInt(b.getAttribute('data-rev'), 10) || 0) + 1;
+  b.setAttribute('data-rev', rev);
+  document.querySelectorAll('input').forEach(function (i) {
+    i.setAttribute('value', i.value);
+  });
+  var html = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+  var blob = new Blob([html], {type: 'text/html;charset=utf-8'});
+  var a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = b.getAttribute('data-name') + '-v' + rev + '.html';
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
+});
+</script>
+
+
+</body></html>
